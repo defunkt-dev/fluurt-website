@@ -29,6 +29,7 @@
   <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/video.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -100,12 +101,10 @@
           <a class="text-link" href="https://clever-melba-397605.netlify.app/marko-studio/sandbox-tree/" target="_blank" rel="noopener">Open the live demo <span aria-hidden="true">&rarr;</span></a>
         </div>
         <div class="demo-media">
-          <div class="video-slot">
-            <div class="video-slot-inner">
-              <span class="play" aria-hidden="true"></span>
-              <p>Demo video coming soon</p>
-            </div>
-          </div>
+          <video class="video-slot" src="assets/demo.mp4" poster="assets/demo-poster.jpg" width="1920" height="1080"
+                 autoplay muted loop playsinline controls preload="metadata"
+                 controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture disableremoteplayback
+                 aria-label="fluurt demo: a full-stack app booting, rebuilding and serving in a browser tab, including offline"></video>
         </div>
       </div>
     </section>
