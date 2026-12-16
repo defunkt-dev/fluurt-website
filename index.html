@@ -28,8 +28,8 @@
 
   <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/site.css?v=3">
-  <script src="assets/video.js?v=3" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=4">
+  <script src="assets/video.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -155,7 +155,35 @@
       </div>
     </section>
 
-    <section id="how" class="section section-alt">
+    <section id="bill" class="section section-alt">
+      <div class="wrap">
+        <p class="eyebrow">The economics</p>
+        <h2>What this means for your cloud bill</h2>
+        <div class="bill">
+          <div class="bill-col bill-gone">
+            <h3><span class="bill-dot" aria-hidden="true"></span>Goes away</h3>
+            <ul>
+              <li>Application servers or functions that render pages and handle requests</li>
+              <li>Cold starts, and the always-on instances kept warm to avoid them</li>
+              <li>Per-request and per-GB-hour compute charges as traffic grows</li>
+              <li>Cloud sandboxes or VMs for previews and dev environments</li>
+              <li>Build minutes spent on previews</li>
+            </ul>
+          </div>
+          <div class="bill-col bill-stays">
+            <h3><span class="bill-dot" aria-hidden="true"></span>Stays the same</h3>
+            <ul>
+              <li>Your database, auth and payments (Supabase, Clerk, Stripe and similar), billed as before</li>
+              <li>Static file hosting and bandwidth, which is cheap or free on most hosts and still grows with visitors</li>
+              <li>A thin endpoint, if your app needs to keep a real secret</li>
+            </ul>
+          </div>
+        </div>
+        <p class="bill-close">Traffic stops driving your compute bill.</p>
+      </div>
+    </section>
+
+    <section id="how" class="section">
       <div class="wrap">
         <p class="eyebrow">Where it fits</p>
         <h2>Who it is for</h2>
@@ -180,7 +208,7 @@
       </div>
     </section>
 
-    <section id="waitlist" class="section">
+    <section id="waitlist" class="section section-alt">
       <div class="wrap waitlist">
         <div>
           <p class="eyebrow">Early access</p>
