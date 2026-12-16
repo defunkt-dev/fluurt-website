@@ -21,7 +21,8 @@
 [[headers]]
   for = "/assets/*"
   [headers.values]
-    Cache-Control = "public, max-age=604800"
+    # Not fingerprinted, so always revalidate. Netlify still serves from its CDN.
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
   for = "/assets/fonts/*"
