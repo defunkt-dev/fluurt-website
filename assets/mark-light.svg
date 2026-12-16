@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 12 346 220" width="346" height="220">
+  <defs>
+    <linearGradient id="person" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#3f6bff"></stop>
+      <stop offset="1" stop-color="#37cffb"></stop>
+    </linearGradient>
+  </defs>
+  <circle cx="72" cy="56" r="30" fill="url(#person)"></circle>
+  <path d="M72,94 L72,176 Q72,214 110,214 Q148,214 148,156 L206,96" fill="none" stroke="url(#person)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M214,94 L214,196 Q214,214 234,214 L336,214 Q354,214 354,196 L354,94" fill="none" stroke="#cfd8d2" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"></path>
+  <rect x="236" y="120" width="96" height="18" rx="9" fill="#2a9d4b" opacity="0.95">
+    
+  </rect>
+  <rect x="236" y="152" width="70" height="18" rx="9" fill="#2a9d4b" opacity="0.7">
+    
+  </rect>
+  <rect x="236" y="184" width="52" height="18" rx="9" fill="#2a9d4b" opacity="0.5">
+    
+  </rect>
+  <path transform="translate(178.8,14) scale(0.6)" d="M52,90 C12,58 2,45 2,27 A26,26 0 0 1 52,20 A26,26 0 0 1 102,27 C102,45 92,58 52,90 Z" fill="#f4353b"></path>
+</svg>
