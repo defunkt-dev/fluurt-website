@@ -186,6 +186,22 @@ video.video-slot { display: block; width: 100%; max-width: 100%; height: auto; m
 .bill-stays li::before { content: ""; position: absolute; left: 4px; top: 8px; width: 8px; height: 8px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--muted); }
 .section .bill-close { margin-top: 30px; font-weight: 700; font-size: clamp(22px, 2.6vw, 30px); letter-spacing: -0.01em; color: var(--text); }
 
+/* Compare */
+.cmp { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
+.cmp-col p { font-size: 17px; }
+.cmp-us { box-shadow: inset 0 0 0 1.5px var(--green); }
+.cmp-us h3 { color: var(--green); }
+
+/* Limits */
+.limits { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.seo { margin-top: 20px; border-radius: 16px; padding: 28px; border: 1.5px dashed var(--line); }
+.seo h3 { margin-bottom: 10px; }
+.seo p { max-width: 60em; }
+
+/* Footer credit */
+.foot-credit a { color: var(--text); font-weight: 700; text-decoration: none; border-bottom: 1.5px solid var(--green); }
+.foot-credit a:hover { color: var(--green); }
+
 /* Waitlist */
 .waitlist { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; }
 .form { background: var(--surface); border-radius: 18px; padding: 28px; box-shadow: inset 0 0 0 1px var(--line); display: grid; gap: 18px; }
@@ -219,6 +235,7 @@ video.video-slot { display: block; width: 100%; max-width: 100%; height: auto; m
 @media (max-width: 960px) {
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
   .demo, .waitlist, .bill { grid-template-columns: 1fr; gap: 40px; }
+  .limits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bill { gap: 16px; }
 }
 @media (max-width: 640px) {
@@ -227,7 +244,7 @@ video.video-slot { display: block; width: 100%; max-width: 100%; height: auto; m
   .hero { padding: 48px 0 64px; }
   .lockup { margin-bottom: 36px; }
   .section { padding: 68px 0; }
-  .grid-4, .grid-3 { grid-template-columns: 1fr; }
+  .grid-4, .grid-3, .limits, .cmp { grid-template-columns: 1fr; }
   .cta .btn { flex: 1 1 100%; }
   .form { padding: 22px; }
   .foot-copy { margin-left: 0 !important; }

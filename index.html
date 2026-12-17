@@ -28,8 +28,8 @@
 
   <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/site.css?v=4">
-  <script src="assets/video.js?v=4" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=5">
+  <script src="assets/video.js?v=5" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -155,7 +155,24 @@
       </div>
     </section>
 
-    <section id="bill" class="section section-alt">
+    <section id="compare" class="section section-alt">
+      <div class="wrap">
+        <p class="eyebrow">How it compares</p>
+        <h2>Compared to StackBlitz WebContainers</h2>
+        <div class="cmp">
+          <article class="card cmp-col">
+            <h3>WebContainers</h3>
+            <p>Emulates Node in the browser and runs your dev server on top of that emulation. It needs cross-origin isolation headers, and it's built for development: to put the app in front of real visitors, you still deploy it to a server.</p>
+          </article>
+          <article class="card cmp-col cmp-us">
+            <h3>fluurt</h3>
+            <p>Runs the framework itself, not an emulated OS. It needs no special headers, and what you publish is static files that serve the full app to every visitor, hosted anywhere.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bill" class="section">
       <div class="wrap">
         <p class="eyebrow">The economics</p>
         <h2>What this means for your cloud bill</h2>
@@ -180,6 +197,39 @@
           </div>
         </div>
         <p class="bill-close">Traffic stops driving your compute bill.</p>
+      </div>
+    </section>
+
+    <section id="limits" class="section section-alt">
+      <div class="wrap">
+        <p class="eyebrow">Straight answers</p>
+        <h2>What it's not for</h2>
+        <div class="grid limits">
+          <article class="card">
+            <h3>Secrets</h3>
+            <p>A tab can't hold a Stripe key or a database password, so fluurt never asks it to. Apps that need one keep a single small function on your own account. Setting it up for you is planned. Everything else runs in the tab.</p>
+          </article>
+          <article class="card">
+            <h3>Permission checks</h3>
+            <p>fluurt renders. Your database and auth provider enforce, as they already do with Supabase rules, Clerk or Auth0. Nothing to add.</p>
+          </article>
+          <article class="card">
+            <h3>Background work</h3>
+            <p>Webhooks, cron and queues run with your vendor or your cloud account, the same way they do today. fluurt removes the server that answered visitors, not the one that runs while they're away.</p>
+          </article>
+          <article class="card">
+            <h3>Node-only code</h3>
+            <p>Native binaries and filesystem access won't run. Browser-compatible npm packages work.</p>
+          </article>
+          <article class="card">
+            <h3>Large apps</h3>
+            <p>Proven on small projects so far. Limits are measured next.</p>
+          </article>
+        </div>
+        <div class="seo">
+          <h3>SEO and first visit</h3>
+          <p>A first-time visitor, a search crawler and a social card should all get a complete page. The plan is to render every public page once at publish time and save it as real HTML on the CDN, with every streamed section already in place. The page hydrates in place, so nothing is thrown away or redrawn. After the first page loads, every click after that is rendered live in the tab.</p>
+        </div>
       </div>
     </section>
 
@@ -249,6 +299,7 @@
     <div class="wrap foot-row">
       <p class="foot-brand">fluurt</p>
       <p class="foot-tag">Fast, lean, unified, updatable runtime targets.</p>
+      <p class="foot-credit">Built with <span class="heart" aria-label="love">❤️</span> by <a href="https://github.com/defunkt-dev" target="_blank" rel="noopener">defunkt-dev</a></p>
       <p class="foot-copy">&copy; 2026 fluurt</p>
     </div>
   </footer>
